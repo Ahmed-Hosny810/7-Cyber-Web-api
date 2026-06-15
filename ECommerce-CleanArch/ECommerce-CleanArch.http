@@ -1,0 +1,6 @@
+@ECommerce_CleanArch_HostAddress = http://localhost:5147
+
+GET {{ECommerce_CleanArch_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
